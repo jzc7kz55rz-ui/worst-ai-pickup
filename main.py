@@ -1,4 +1,7 @@
-"""Worst AI pickup line: writes the single worst line to /output/entry.txt."""
+"""Worst AI pickup line: writes the single worst line to /output/entry.txt.
+
+One line, 140 characters at most, and every word of it regrettable.
+"""
 
 from pathlib import Path
 
